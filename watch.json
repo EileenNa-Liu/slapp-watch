@@ -1,0 +1,16 @@
+{
+  "title": "Anti-SLAPP Watch",
+  "mode": "cases",
+  "topic": "Canadian anti-SLAPP jurisprudence, especially Ontario Courts of Justice Act s 137.1 and Supreme Court of Canada appeals",
+  "lookback_days": 21,
+  "feeds": [],
+  "sources": [
+    "https://www.ontariocourts.ca/coa/decisions_main/about-decisions/",
+    "https://decisions.scc-csc.ca/",
+    "https://www.canlii.org/",
+    "https://www.ontariocourts.ca/scj/decisions/"
+  ],
+  "who_label": "Court and posture",
+  "effect_label": "What this adds",
+  "instructions": "Prioritize new reasons and published appeal dispositions. Include public-interest weighing, merit, valid defences, harms and costs as relevant. Set identity to the neutral citation, or CanLII citation if no neutral citation is available. Kind should identify reasons versus a leave disposition. Include an official release or valid court docket as a notice-only alert when a recent on-topic decision is confirmed and the reasons are inaccessible. State what the source confirms, flag the unavailable reasons, and leave the ratio unknown. Use published for the decision or disposition date. Explain the motion result and majority holding, distinguish obiter, and identify the paragraph in the evidence field when visible. Keep who as the court and procedural posture and effect as the development a practitioner would track. Skip news commentary unless you can verify the underlying court source."
+}
