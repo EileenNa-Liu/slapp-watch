@@ -33,4 +33,11 @@ An empty digest means the scan found no matches within its sources and date wind
 
 Tell Codex, Claude Code, or another coding assistant: “Set up this fork for my research interests.” [AGENTS.md](AGENTS.md) describes the private configuration. Check the configured feeds with `python3 watch.py --feed-check` and run the offline checks with `python3 -m unittest`.
 
-[MIT license](LICENSE)
+## Credit and citation
+
+Original project concept and research direction by [EileenNa-Liu](https://github.com/EileenNa-Liu).
+If this project informs a paper, presentation, or derivative project, please cite the original.
+
+> EileenNa-Liu. (2026). *Anti-SLAPP Watch* [Computer software]. https://github.com/EileenNa-Liu/slapp-watch
+
+GitHub provides APA and BibTeX citations through **Cite this repository**. Copies and substantial portions of the code must retain the copyright and permission notices under the [MIT License](LICENSE).

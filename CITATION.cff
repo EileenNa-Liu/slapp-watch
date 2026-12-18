@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use or build on this project in published work, please cite it as below."
+type: software
+title: "Anti-SLAPP Watch"
+authors:
+  - family-names: "EileenNa-Liu"
+    website: "https://github.com/EileenNa-Liu"
+date-released: "2026-12-18"
+license: MIT
+repository-code: "https://github.com/EileenNa-Liu/slapp-watch"
+url: "https://github.com/EileenNa-Liu/slapp-watch"
